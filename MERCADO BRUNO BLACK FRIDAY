@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Grupo WhatsApp</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+margin-top:100px;
+}
+.botao{
+background:#25D366;
+color:white;
+padding:15px 30px;
+border-radius:10px;
+text-decoration:none;
+font-size:22px;
+}
+</style>
+</head>
+<body>
+
+<h1>Bem-vindo ao Wi-Fi</h1>
+
+<p>Clique abaixo para entrar no grupo.</p>
+
+<a class="botao"
+href="https://chat.whatsapp.com/JLAoCzxPEjgIlYBhGUE1Oj">
+Entrar no Grupo
+</a>
+
+</body>
+</html>
